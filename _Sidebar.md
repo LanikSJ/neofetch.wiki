@@ -16,4 +16,4 @@
     - [Ascii file format](https://github.com/LanikSJ/neofetch/wiki/Custom-Ascii-art-file-format)
 - **Other**
     - [Shellcheck Exclusions](https://github.com/LanikSJ/neofetch/wiki/Shellcheck-Exclusions)
-    - [Neofetch Branding](https://github.com/dylanaraps/neofetch-branding)
+    - [Neofetch Branding](https://github.com/LanikSJ/neofetch-branding)
