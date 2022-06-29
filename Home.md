@@ -1,4 +1,4 @@
-Welcome to the neofetch wiki.
+Welcome to the New Neofetch wiki.
 - **[Home](https://github.com/LanikSJ/neofetch/wiki)**
 - **General**
     - [Dependencies](https://github.com/LanikSJ/neofetch/wiki/Dependencies)
