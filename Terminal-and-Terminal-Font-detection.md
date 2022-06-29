@@ -1,4 +1,4 @@
-**[#252](https://github.com/dylanaraps/neofetch/pull/252)** added support for displaying the terminal emulator in use as well as the font the terminal emulator is currently using.
+**[#252](https://github.com/LanikSJ/neofetch/pull/252)** added support for displaying the terminal emulator in use as well as the font the terminal emulator is currently using.
 
 ## Terminal Detection
 

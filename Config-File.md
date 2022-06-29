@@ -2,7 +2,7 @@ This is the default config file from neofetch 7.1.0:
 
 ```
 # See this wiki page for more info:
-# https://github.com/dylanaraps/neofetch/wiki/Customizing-Info
+# https://github.com/LanikSJ/neofetch/wiki/Customizing-Info
 print_info() {
     info title
     info underline
@@ -818,7 +818,7 @@ thumbnail_dir="${XDG_CACHE_HOME:-${HOME}/.cache}/thumbnails/neofetch"
 # Flag:     --crop_mode
 #
 # See this wiki page to learn about the fit and fill options.
-# https://github.com/dylanaraps/neofetch/wiki/What-is-Waifu-Crop%3F
+# https://github.com/LanikSJ/neofetch/wiki/What-is-Waifu-Crop%3F
 crop_mode="normal"
 
 # Crop offset

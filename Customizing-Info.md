@@ -25,7 +25,7 @@ I've also created a few "helper" functions to make customization easier. The fun
 
 ### GNU/Linux Systems
 
-The per-user location for neofetch's config is `${HOME}/.config/neofetch/config.conf` and neofetch will copy its [default config](https://github.com/dylanaraps/neofetch/wiki/Config-File) here on first run if installed correctly (Using the Makefile or a Distro package).
+The per-user location for neofetch's config is `${HOME}/.config/neofetch/config.conf` and neofetch will copy its [default config](https://github.com/LanikSJ/neofetch/wiki/Config-File) here on first run if installed correctly (Using the Makefile or a Distro package).
 
 Neofetch also installs a system-wide editable config file at `/etc/neofetch/config.conf` (This is where it copies the user config from).
 
@@ -106,7 +106,7 @@ Special functions:
 
 Old functions:
 
-* `line_break` – removed in [85a1bd0](https://github.com/dylanaraps/neofetch/commit/85a1bd0af7e5b5752683c586305164f0d6444550), use `prin` instead
+* `line_break` – removed in [85a1bd0](https://github.com/LanikSJ/neofetch/commit/85a1bd0af7e5b5752683c586305164f0d6444550), use `prin` instead
 
 ### prin
 

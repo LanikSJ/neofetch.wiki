@@ -42,7 +42,7 @@ the latest release and running the Makefile.
 ## Latest Release
 
 1. Download the latest release.
-    - https://github.com/dylanaraps/neofetch/releases/latest
+    - https://github.com/LanikSJ/neofetch/releases/latest
 2. Run `make install` inside the script directory to install the script.
     - **MacOS**: `make PREFIX=/usr/local install`
     - **Haiku**: `make PREFIX=/boot/home/config/non-packaged install`
@@ -53,7 +53,7 @@ the latest release and running the Makefile.
 ## Latest Git Master (Bleeding Edge)
 
 1. Git clone the repo.
-    - `git clone https://github.com/dylanaraps/neofetch`
+    - `git clone https://github.com/LanikSJ/neofetch`
 2. Change working directory to `neofetch`.
     - `cd neofetch`
 3. Install neofetch using the Makefile.

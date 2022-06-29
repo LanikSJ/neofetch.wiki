@@ -24,7 +24,7 @@ When Neofetch detects a Linux distro it first looks for the `lsb_release` comman
 
 When the upstream's version of `lsb_release` is executed the output will be that of the upstream distro. (Arch output on Antergos and etc). This means that unless the downstream distro supplies their own version of `lsb_release` in their own repository, the output will be the upstream distro's.
 
-We had deleted support for `lsb_release` but more complaints came up because it proved to be very useful in detecting a wide number of distros. Almost all distros we officially support provide their own `lsb_release` package which makes `lsb_release` output the correct information. See [issues/493](https://github.com/dylanaraps/neofetch/issues/493)
+We had deleted support for `lsb_release` but more complaints came up because it proved to be very useful in detecting a wide number of distros. Almost all distros we officially support provide their own `lsb_release` package which makes `lsb_release` output the correct information. See [issues/493](https://github.com/LanikSJ/neofetch/issues/493)
 
 >So, shouldn't you add an exception rule in cases like these?
 
