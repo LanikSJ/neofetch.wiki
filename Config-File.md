@@ -1,4 +1,4 @@
-This is the default config file from neofetch 7.1.0:
+This is the default config file from neofetch 7.2.x:
 
 ```
 # See this wiki page for more info:
