@@ -46,6 +46,7 @@ print_info () {
     info "Uptime" uptime
     info "Packages" packages
     info "Shell" shell
+    info "Editor" editor
     info "Resolution" resolution
     info "DE" de
     info "WM" wm
@@ -227,6 +228,7 @@ print_info () {
     info "Uptime" uptime
     info "Packages" packages
     info "Shell" shell
+    info "Editor" editor
     info "Resolution" resolution
     info "DE" de
     info "WM" wm
@@ -253,6 +255,7 @@ print_info () {
     info "Uptime" uptime &
     info "Packages" packages &
     info "Shell" shell &
+    info "Editor" editor &
     info "Window Manager" wm &
     info "GTK Theme" theme &
     info "Icons" icons &

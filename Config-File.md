@@ -13,6 +13,7 @@ print_info() {
     info "Uptime" uptime
     info "Packages" packages
     info "Shell" shell
+    info "Editor" editor
     info "Resolution" resolution
     info "DE" de
     info "WM" wm
@@ -147,6 +148,32 @@ memory_unit="mib"
 # tiny: '908 (pacman, flatpak, snap)'
 # off:  '908'
 package_managers="on"
+
+
+# Editor
+
+
+# Show path to $EDITOR
+#
+# Default: 'off'
+# Values:  'on', 'off'
+# Flag:    --editor_path
+#
+# Example:
+# on:  '/opt/bin/vim'
+# off: 'vim'
+editor_path="off"
+
+# Show $EDITOR version
+#
+# Default:  'on'
+# Values:   'on', 'off'
+# Flag:     '--editor_version'
+#
+# Example:
+# on:  'vim 9.0'
+# off: 'vim'
+editor_version="on"
 
 
 # Shell
